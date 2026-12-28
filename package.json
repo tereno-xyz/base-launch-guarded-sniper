@@ -1,0 +1,31 @@
+{
+  "name": "base-launch-guarded-sniper",
+  "version": "0.1.0",
+  "description": "Non-custodial Base token launch sniper & swap bot starter with atomic honeypot, sell-tax, and deployer-cabal firewall (x402 Base USDC + Uniswap V3/V4).",
+  "type": "module",
+  "main": "src/sniper.mjs",
+  "scripts": {
+    "start": "node src/sniper.mjs",
+    "loop": "node src/sniper.mjs --loop",
+    "scan": "node src/sniper.mjs --scan-only"
+  },
+  "keywords": [
+    "base",
+    "base-bot",
+    "sniper-bot",
+    "clanker",
+    "uniswap-v4",
+    "honeypot-detector",
+    "defi-bot",
+    "x402",
+    "ai-agent",
+    "tereno"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "viem": "^2.31.0"
+  }
+}
